@@ -1,0 +1,16 @@
+.CanvasContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* キャンバス範囲 */
+canvas {
+  border: 3px solid lightgray;
+}
+
+/* ヘッダー領域 */
+.PlayerInfo {
+  display: flex;
+  gap: 2px;
+}
